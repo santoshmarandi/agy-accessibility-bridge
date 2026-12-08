@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Agy Bridge</string>
+    <string name="service_label">Agy Accessibility Bridge</string>
+    <string name="accessibility_service_description">Fast local HTTP bridge (127.0.0.1:17321) allowing Antigravity on this device to read UI elements and perform taps, typing, scrolling, and navigation instantly.</string>
+</resources>
